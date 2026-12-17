@@ -1,0 +1,7 @@
+node_modules
+npm-debug.log
+.git
+bukti
+*.md
+stress-test.js
+docker-stack.yml
