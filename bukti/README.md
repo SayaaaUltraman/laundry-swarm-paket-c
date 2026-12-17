@@ -53,12 +53,12 @@ Proyek: **Laundry Bersih Kilat — Infrastruktur Docker Swarm (Paket C)**
   * `laundry_postgres`: **1/1 Running** (`node-manager`)
  
 ### 9. Pembersihan Port UFW (Hapus 8080 & 91)
-<img width="848" height="689" alt="Screenshot 2026-12-17 121617" src="https://github.com/user-attachments/assets/8d7b06cf-2f80-4de2-b013-5af3e6c446c3" />
+<img width="725" height="567" alt="Screenshot 2026-12-17 121550" src="https://github.com/user-attachments/assets/67c6b44f-344b-4d8e-bf98-a2c34e1165d5" />
 
 * **Keterangan:** Menghapus aturan UFW yang tidak terpakai (`8080/tcp` dan `91/tcp`) pada `node-manager` sehingga hanya port SSH (`22/tcp`), aplikasi (`3002/tcp`), dan port klaster Docker Swarm (`2377/tcp`, `7946/tcp & udp`, `4789/udp`) yang terbuka.
 
 ### 10. Inspect Overlay Network `laundry-net`
-<img width="725" height="567" alt="Screenshot 2026-12-17 121550" src="https://github.com/user-attachments/assets/b629b6d8-87b3-4754-92ae-25160ca753f6" />
+<img width="848" height="689" alt="Screenshot 2026-12-17 121617" src="https://github.com/user-attachments/assets/ae0327d6-529a-4b68-b263-830cd45a750c" />
 
 * **Keterangan:** Verifikasi konfigurasi overlay network `laundry-net` beserta subnet dan container yang terhubung di kedua node.
 
