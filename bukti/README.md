@@ -66,3 +66,8 @@ Proyek: **Laundry Bersih Kilat — Infrastruktur Docker Swarm (Paket C)**
 <img width="1448" height="490" alt="image" src="https://github.com/user-attachments/assets/6535b21b-efaa-42e7-b267-b224400079fe" />
 
 * **Keterangan:** Mengubah status `node-worker` menjadi `drain` sehingga seluruh replika `laundry_laundry-app` otomatis berpindah ke `node-manager`. Pengujian `curl -I http://192.168.56.103:3002` tetap mengembalikan `HTTP/1.1 200 OK`, lalu `node-worker` dikembalikan ke status `active`.
+
+### 12. Bukti Berhasil mengakses link web
+<img width="1681" height="555" alt="Screenshot 2026-12-17 130459" src="https://github.com/user-attachments/assets/0cedc2eb-bf46-4b86-9dd5-07ae2813fb08" />
+
+
