@@ -1,0 +1,15 @@
+﻿=== SELF-HEALING & ROLLING UPDATE (ANGGOTA 3) ===
+Node manager : MuhammadFaathir (Ready/Leader), node-worker: Down
+Service      : laundry_laundry-app (v1, port 3002, 3 replicas)
+
+[Self-Healing - docker kill]
+- Target container killed: 31c19cf14248 (10:36:48.437)
+- Task lama exit code: 137 (l1958jthfk0flet77zpu696z9)
+- Task pengganti pulih ke Running: hs2o1oe97igmdi39ii1xy6se2
+- Endpoint /health setelah kill: HTTP/1.1 200 OK ({"status":"ok","version":"v1","hostname":"740d9589f2e4","db":"connected"})
+
+[Rolling Update - docker service update --force]
+- Waktu mulai: 10:41:06.287
+- Konvergensi: 3 out of 3 tasks -> Service laundry_laundry-app converged
+- Task aktif: na5zvr9la7jn (.1), utbrtdnlx640 (.2), 3fn0d6gbnodz (.3)
+- Hasil loop /health: OK=146 FAIL=0

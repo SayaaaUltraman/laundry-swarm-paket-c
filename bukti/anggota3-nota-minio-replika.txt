@@ -1,0 +1,13 @@
+﻿=== VERIFIKASI NOTA PER CABANG, ROTASI REPLIKA & MINIO (ANGGOTA 3) ===
+Bucket: laundry-order (total objek: 3)
+
+1. CBG-A/NOTA-1797504360100-9b318a64.txt
+   Pelanggan: Andi | Berat: 3 kg | Total: Rp 21000 | Replika: bf542f321e87
+
+2. CBG-A/NOTA-1797504360599-ce1da518.txt
+   Pelanggan: Citra | Berat: 2 kg | Total: Rp 14000 | Replika: 808276d1ecb9
+
+3. CBG-B/NOTA-1797504360268-72d8a06b.txt
+   Pelanggan: Budi | Berat: 4.5 kg | Total: Rp 31500 | Replika: f77a533b0edc
+
+Rotasi hostname GET /health: f77a533b0edc -> 808276d1ecb9 -> bf542f321e87 (berulang merata)
