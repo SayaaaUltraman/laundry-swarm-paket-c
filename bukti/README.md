@@ -51,3 +51,18 @@ Proyek: **Laundry Bersih Kilat — Infrastruktur Docker Swarm (Paket C)**
   * `laundry_laundry-app`: **2/2 Running** (`node-manager` & `node-worker`)
   * `laundry_minio`: **1/1 Running** (`node-manager`)
   * `laundry_postgres`: **1/1 Running** (`node-manager`)
+ 
+### 9. Pembersihan Port UFW (Hapus 8080 & 91)
+<img width="848" height="689" alt="Screenshot 2026-12-17 121617" src="https://github.com/user-attachments/assets/8d7b06cf-2f80-4de2-b013-5af3e6c446c3" />
+
+* **Keterangan:** Menghapus aturan UFW yang tidak terpakai (`8080/tcp` dan `91/tcp`) pada `node-manager` sehingga hanya port SSH (`22/tcp`), aplikasi (`3002/tcp`), dan port klaster Docker Swarm (`2377/tcp`, `7946/tcp & udp`, `4789/udp`) yang terbuka.
+
+### 10. Inspect Overlay Network `laundry-net`
+<img width="725" height="567" alt="Screenshot 2026-12-17 121550" src="https://github.com/user-attachments/assets/b629b6d8-87b3-4754-92ae-25160ca753f6" />
+
+* **Keterangan:** Verifikasi konfigurasi overlay network `laundry-net` beserta subnet dan container yang terhubung di kedua node.
+
+### 11. Uji Failover / Drain Node (`node-worker`)
+<img width="1448" height="490" alt="image" src="https://github.com/user-attachments/assets/6535b21b-efaa-42e7-b267-b224400079fe" />
+
+* **Keterangan:** Mengubah status `node-worker` menjadi `drain` sehingga seluruh replika `laundry_laundry-app` otomatis berpindah ke `node-manager`. Pengujian `curl -I http://192.168.56.103:3002` tetap mengembalikan `HTTP/1.1 200 OK`, lalu `node-worker` dikembalikan ke status `active`.
