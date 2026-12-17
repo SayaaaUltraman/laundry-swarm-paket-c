@@ -1,0 +1,5 @@
+ID             NAME                  MODE         REPLICAS   IMAGE                           PORTS
+47iwax4n5lnx   laundry_laundry-app   replicated   4/3        127.0.0.1:5000/laundry-app:v1   *:3002->3002/tcp
+x0bj4auyqn9a   laundry_minio         replicated   1/1        chainguard/minio:latest         
+iavnon1c332u   laundry_postgres      replicated   1/1        postgres:15-alpine              
+k7vqlxhbl2cs   registry              replicated   1/1        registry:2                      *:5000->5000/tcp

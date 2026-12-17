@@ -1,0 +1,12 @@
+=== GET /health (rotasi hostname) ===
+{"status":"ok","version":"v1","hostname":"f77a533b0edc","db":"connected"}
+{"status":"ok","version":"v1","hostname":"808276d1ecb9","db":"connected"}
+{"status":"ok","version":"v1","hostname":"bf542f321e87","db":"connected"}
+
+=== POST /orders bersamaan CBG-A & CBG-B ===
+id:4 | CBG-A | Rina | 2.50 kg | 17500.00 | nota_object: CBG-A/NOTA-1797508213715-8957b158.txt
+id:5 | CBG-B | Doni | 3.00 kg | 21000.00 | nota_object: CBG-B/NOTA-1797508213713-22b5c078.txt
+
+=== Self-Healing docker kill bf542f321e87 ===
+Task gagal sebelumnya: na5zvr9la7jn (exit 137)
+Task baru pengganti: o6wb3tqlpj46 (Ready -> Running), /health tetap HTTP/1.1 200 OK
