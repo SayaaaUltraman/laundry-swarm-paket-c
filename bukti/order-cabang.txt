@@ -1,0 +1,38 @@
+HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 90
+ETag: W/"5a-cgy6nn4/N//dkqjSqcbEbBwh41Y"
+Date: Fri, 18 Dec 2026 00:02:05 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Validasi gagal: branch_code, customer_name wajib diisi dan weight_kg harus > 0"}HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 90
+ETag: W/"5a-cgy6nn4/N//dkqjSqcbEbBwh41Y"
+Date: Fri, 18 Dec 2026 00:02:05 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Validasi gagal: branch_code, customer_name wajib diisi dan weight_kg harus > 0"}HTTP/1.1 201 Created
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 238
+ETag: W/"ee-PlkStGfP75QbMRfgBFjBYA+mGfU"
+Date: Fri, 18 Dec 2026 00:02:34 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Pesanan berhasil dibuat","order":{"id":15,"branch_code":"CBG-A","customer_name":"Budi","weight_kg":"3.00","total_price":"21000.00","nota_object":"CBG-A/NOTA-1797552154629-ff4c4441.txt","created_at":"2026-12-18T00:02:34.705Z"}}
+HTTP/1.1 201 Created
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 238
+ETag: W/"ee-KJmWZtprsZ2JwpN60ft/b5Bn/ro"
+Date: Fri, 18 Dec 2026 00:02:34 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Pesanan berhasil dibuat","order":{"id":16,"branch_code":"CBG-B","customer_name":"Sari","weight_kg":"5.00","total_price":"35000.00","nota_object":"CBG-B/NOTA-1797552154761-86e93875.txt","created_at":"2026-12-18T00:02:34.789Z"}}

@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE                           COMMAND                  CREATED         STATUS                   PORTS      NAMES
+5cbf72df2619   127.0.0.1:5000/laundry-app:v1   "docker-entrypoint.s…"   4 minutes ago   Up 4 minutes (healthy)   3002/tcp   laundry_laundry-app.1.t1c9hzn6u79n0mi1b63fyzugc
+711b20ba4118   127.0.0.1:5000/laundry-app:v1   "docker-entrypoint.s…"   5 minutes ago   Up 4 minutes (healthy)   3002/tcp   laundry_laundry-app.3.uqklm5e5lvt1k9t3go43qh0iz
+5af43fb522e4   127.0.0.1:5000/laundry-app:v1   "docker-entrypoint.s…"   5 minutes ago   Up 4 minutes (healthy)   3002/tcp   laundry_laundry-app.2.z4jnn6bfq2qhlozzhxk5o7k8n

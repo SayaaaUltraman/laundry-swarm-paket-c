@@ -1,0 +1,3 @@
+ID                            HOSTNAME          STATUS    AVAILABILITY   MANAGER STATUS   ENGINE VERSION
+zed61moulk01tvcjvbd1pe5g6 *   MuhammadFaathir   Ready     Active         Leader           29.9.2
+9aqj9h1wvvxadu6462asum50h     node-worker       Down      Active                          29.10.2

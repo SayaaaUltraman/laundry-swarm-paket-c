@@ -1,0 +1,20 @@
+IMAGE                                                                                                                        ID             DISK USAGE   CONTENT SIZE   EXTRA
+127.0.0.1:5000/laundry-app:v1                                                                                                b620ee0fa77e        251MB           55MB   U    
+bigbeartechworld/big-bear-nextcloud-with-smbclient@sha256:9ea77a8ab20fa1c0988842a22670da4363a6db26d322b2eed6509252d5df7304   9ea77a8ab20f       3.02GB          754MB   U    
+chainguard/minio:latest@sha256:28f164c066f5ed71e8735361910308da83c38782dd239e9a1218f515063a4f9c                              28f164c066f5        236MB         64.2MB        
+chainguard/minio:latest@sha256:3614fc2e165a6ac257b6481a0ce244522e3caeff331dae97ce80620cf1720486                              3614fc2e165a        236MB         64.2MB   U    
+kasir-app:v1                                                                                                                 f7416c3b1f46        272MB         63.6MB        
+kelompok1/laundry-app:v1                                                                                                     cf990c7a501c        251MB           55MB        
+laravel-kelas-d:latest                                                                                                       a5c9f74a6754        153MB           40MB   U    
+laundry-app:v1                                                                                                               96f1471d8d87        244MB         57.2MB        
+mysql:latest                                                                                                                 7b16ec7caa94       1.08GB          304MB   U    
+nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8                                         25a0ee122bb0        103MB         29.7MB        
+nginx:latest                                                                                                                 600f7cd45e27        243MB         66.8MB   U    
+nicolargo/glances@sha256:2d16ab0fdba4b9f61b327f78dbb8a7e7931f4967be8e1db4d37326e4680e8433                                    2d16ab0fdba4        660MB          154MB   U    
+portainer/portainer-ce:latest                                                                                                3609c307943b        201MB         45.4MB   U    
+postgres:15-alpine@sha256:2e7e6344f4d7374d441fadcf75f78025c797f3cc96938d7af60b733f10b43fe4                                   2e7e6344f4d7        432MB          119MB   U    
+postgres@sha256:2c954f8c5d03da58f8b82645b783b56c1135df17e650b186b296fa1bb71f9cfd                                             2c954f8c5d03        540MB          138MB   U    
+redis@sha256:d06ff6ec778c7f2a5c0dfaf58141d598efaa50a89d0e966faedfdf122cef451b                                                d06ff6ec778c        159MB         42.6MB   U    
+registry:2@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373                                           a3d8aaa63ed8       37.4MB         10.3MB   U    
+rustfs/rustfs:latest                                                                                                         ee717072290b        488MB          137MB   U    
+syncthing/syncthing@sha256:2b71da7c0d0a91a6ae5285ad079226fecc0a365d08b27720e1f7037b018f7546                                  2b71da7c0d0a       72.3MB           21MB   U    

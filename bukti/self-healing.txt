@@ -1,0 +1,18 @@
+Target ID: 5cbf72df2619
+Waktu pulih: 13 detik (HTTP 200)
+ID             NAME                        IMAGE                           NODE              DESIRED STATE   CURRENT STATE                    ERROR                          PORTS
+qpdxga8w5uj8   laundry_laundry-app.1       127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Running         Running less than a second ago                                  
+t1c9hzn6u79n    \_ laundry_laundry-app.1   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Failed 12 seconds ago            "task: non-zero exit (137)"    
+nw3i06gbf1fn    \_ laundry_laundry-app.1   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Rejected 5 minutes ago           "Canceled: context canceled"   
+u5zwwvydhpcp    \_ laundry_laundry-app.1   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Rejected 5 minutes ago           "Canceled: context canceled"   
+m41v3pkrgoax    \_ laundry_laundry-app.1   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Failed 5 minutes ago             "task: non-zero exit (255)"    
+z4jnn6bfq2qh   laundry_laundry-app.2       127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Running         Running 4 minutes ago                                           
+rl9zz5ktbkw3    \_ laundry_laundry-app.2   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Shutdown 9 hours ago                                            
+3j8ziyk6pl8q    \_ laundry_laundry-app.2   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Shutdown 9 hours ago                                            
+pbda0gqwbzto    \_ laundry_laundry-app.2   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Shutdown 9 hours ago                                            
+txa6wfzel42w    \_ laundry_laundry-app.2   nginx:alpine                    node-worker       Shutdown        Running 30 hours ago                                            
+uqklm5e5lvt1   laundry_laundry-app.3       127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Running         Running 4 minutes ago                                           
+cb43fdi5xn4y    \_ laundry_laundry-app.3   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Failed 5 minutes ago             "task: non-zero exit (255)"    
+zqdx7c0b0cby    \_ laundry_laundry-app.3   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Shutdown 8 hours ago                                            
+x4p4umtw1rhg    \_ laundry_laundry-app.3   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Shutdown 9 hours ago                                            
+nokl9jwo6akl    \_ laundry_laundry-app.3   127.0.0.1:5000/laundry-app:v1   MuhammadFaathir   Shutdown        Shutdown 9 hours ago                                            

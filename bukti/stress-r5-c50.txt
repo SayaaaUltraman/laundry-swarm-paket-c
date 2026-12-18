@@ -1,0 +1,14 @@
+=== Replika: 5 | Konkurensi: 50 | Durasi: 15s ===
+Running 15s test @ http://127.0.0.1:3002/health
+  4 threads and 50 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    78.81ms  103.96ms   1.34s    95.54%
+    Req/Sec   189.66     51.99   370.00     74.12%
+  Latency Distribution
+     50%   57.34ms
+     75%   79.13ms
+     90%  117.97ms
+     99%  657.73ms
+  11359 requests in 15.08s, 3.34MB read
+Requests/sec:    753.00
+Transfer/sec:    226.49KB
